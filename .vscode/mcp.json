@@ -1,0 +1,41 @@
+{
+	"servers": {
+		"Mindverse-MarketMind": {
+			"type": "http",
+			"url": "https://api.mindverse-ai.tech/api/v1/marketmind/mcp"
+		},
+		"Mindverse-MarketMind-Core": {
+			"type": "http",
+			"url": "https://api.mindverse-ai.tech/api/v1/marketmind/core/mcp"
+		},
+		"Mindverse-MarketMind-Growth": {
+			"type": "http",
+			"url": "https://api.mindverse-ai.tech/api/v1/marketmind/growth/mcp"
+		},
+		"Mindverse-MarketPulse": {
+			"type": "http",
+			"url": "https://api.mindverse-ai.tech/api/v1/marketpulse/mcp"
+		},
+		"Mindverse-CivicMind": {
+			"type": "http",
+			"url": "https://api.mindverse-ai.tech/api/v1/civicmind/mcp"
+		},
+		"Mindverse-ESGMind": {
+			"type": "http",
+			"url": "https://api.mindverse-ai.tech/api/v1/esgmind/mcp"
+		},
+		"Mindverse-Platform-Tavily": {
+			"type": "http",
+			"url": "https://api.mindverse-ai.tech/api/v1/platform/tavily/mcp"
+		},
+		"Mindverse-Platform-QueryMind-Search": {
+			"type": "http",
+			"url": "https://api.mindverse-ai.tech/api/v1/platform/querymind-search/mcp"
+		},
+		"Mindverse-Platform-QueryMind-Reasoning": {
+			"type": "http",
+			"url": "https://api.mindverse-ai.tech/api/v1/platform/querymind-reasoning/mcp"
+		}
+	},
+	"inputs": []
+}
